@@ -1,0 +1,34 @@
+{
+  "name": "pi-codex-fast-mode",
+  "version": "0.1.0",
+  "description": "Minimal pi extension that toggles OpenAI Codex priority service tier.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Marko Nakic",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/markoonakic/pi-codex-fast-mode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/markoonakic/pi-codex-fast-mode/issues"
+  },
+  "homepage": "https://github.com/markoonakic/pi-codex-fast-mode#readme",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "openai-codex",
+    "fast-mode",
+    "service-tier"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "check": "pi --list-models -e ./ >/dev/null"
+  }
+}
